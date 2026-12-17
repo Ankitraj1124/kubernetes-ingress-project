@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: website1-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: website1
+  template:
+    metadata:
+      labels:
+        app: website1
+    spec:
+      containers:
+        - name: website1
+          image: website1:v1
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 80
+

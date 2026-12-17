@@ -1,0 +1,19 @@
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+
+# Kubernetes
+kubeconfig
+*.kubeconfig
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
